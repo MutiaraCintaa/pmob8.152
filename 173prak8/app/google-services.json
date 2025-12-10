@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1084034888110",
+    "firebase_url": "https://prak8-1f4af-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "prak8-1f4af",
+    "storage_bucket": "prak8-1f4af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084034888110:android:04102ce5acfe3ec077983f",
+        "android_client_info": {
+          "package_name": "com.yoman.a173prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmGyi4RaOjnqeNi7VxHnHzTNyYwm-LG5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
